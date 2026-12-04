@@ -1,1 +1,2075 @@
-__PLACEHOLDER__
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "dsh:grok-account-book",
+      "name": "Grok / account-book",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/account-book）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/account-book",
+        "packageName": "dsh-plugin-grok-account-book"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/account-book",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-account-research",
+      "name": "Grok / account-research",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/account-research）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/account-research",
+        "packageName": "dsh-plugin-grok-account-research"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/account-research",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-ai-search-visibility",
+      "name": "Grok / ai-search-visibility",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/ai-search-visibility）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/ai-search-visibility",
+        "packageName": "dsh-plugin-grok-ai-search-visibility"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/ai-search-visibility",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-alfred",
+      "name": "Grok / alfred",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/alfred）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/alfred",
+        "packageName": "dsh-plugin-grok-alfred"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/alfred",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-apple-search-ads-review",
+      "name": "Grok / apple-search-ads-review",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/apple-search-ads-review）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/apple-search-ads-review",
+        "packageName": "dsh-plugin-grok-apple-search-ads-review"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/apple-search-ads-review",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-best-video-editor",
+      "name": "Grok / best-video-editor",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/best-video-editor）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/best-video-editor",
+        "packageName": "dsh-plugin-grok-best-video-editor"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/best-video-editor",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-call-follow-ups",
+      "name": "Grok / call-follow-ups",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/call-follow-ups）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/call-follow-ups",
+        "packageName": "dsh-plugin-grok-call-follow-ups"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/call-follow-ups",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-chief-health",
+      "name": "Grok / chief-health",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/chief-health）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/chief-health",
+        "packageName": "dsh-plugin-grok-chief-health"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/chief-health",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-clip-bot",
+      "name": "Grok / clip-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/clip-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/clip-bot",
+        "packageName": "dsh-plugin-grok-clip-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/clip-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-company-docs-q-a",
+      "name": "Grok / company-docs-q-a",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/company-docs-q-a）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/company-docs-q-a",
+        "packageName": "dsh-plugin-grok-company-docs-q-a"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/company-docs-q-a",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-competitor-watching",
+      "name": "Grok / competitor-watching",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/competitor-watching）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/competitor-watching",
+        "packageName": "dsh-plugin-grok-competitor-watching"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/competitor-watching",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-cooper",
+      "name": "Grok / cooper",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/cooper）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/cooper",
+        "packageName": "dsh-plugin-grok-cooper"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/cooper",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-credit-card-max",
+      "name": "Grok / credit-card-max",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/credit-card-max）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/credit-card-max",
+        "packageName": "dsh-plugin-grok-credit-card-max"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/credit-card-max",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-critiquito",
+      "name": "Grok / critiquito",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/critiquito）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/critiquito",
+        "packageName": "dsh-plugin-grok-critiquito"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/critiquito",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-customer-call-coach",
+      "name": "Grok / customer-call-coach",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/customer-call-coach）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/customer-call-coach",
+        "packageName": "dsh-plugin-grok-customer-call-coach"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/customer-call-coach",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-customer-question-drafter",
+      "name": "Grok / customer-question-drafter",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/customer-question-drafter）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/customer-question-drafter",
+        "packageName": "dsh-plugin-grok-customer-question-drafter"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/customer-question-drafter",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-customer-stories",
+      "name": "Grok / customer-stories",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/customer-stories）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/customer-stories",
+        "packageName": "dsh-plugin-grok-customer-stories"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/customer-stories",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-dan-lanning",
+      "name": "Grok / dan-lanning",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/dan-lanning）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/dan-lanning",
+        "packageName": "dsh-plugin-grok-dan-lanning"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/dan-lanning",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-deal-hunting",
+      "name": "Grok / deal-hunting",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/deal-hunting）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/deal-hunting",
+        "packageName": "dsh-plugin-grok-deal-hunting"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/deal-hunting",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-deal-qualification",
+      "name": "Grok / deal-qualification",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/deal-qualification）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/deal-qualification",
+        "packageName": "dsh-plugin-grok-deal-qualification"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/deal-qualification",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-dial-bot",
+      "name": "Grok / dial-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/dial-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/dial-bot",
+        "packageName": "dsh-plugin-grok-dial-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/dial-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-distro-bot",
+      "name": "Grok / distro-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/distro-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/distro-bot",
+        "packageName": "dsh-plugin-grok-distro-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/distro-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-dr-eggbot-v2",
+      "name": "Grok / dr-eggbot-v2",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/dr-eggbot-v2）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/dr-eggbot-v2",
+        "packageName": "dsh-plugin-grok-dr-eggbot-v2"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/dr-eggbot-v2",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-ebr-value-deck-builder",
+      "name": "Grok / ebr-value-deck-builder",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/ebr-value-deck-builder）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/ebr-value-deck-builder",
+        "packageName": "dsh-plugin-grok-ebr-value-deck-builder"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/ebr-value-deck-builder",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-echo",
+      "name": "Grok / echo",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/echo）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/echo",
+        "packageName": "dsh-plugin-grok-echo"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/echo",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-engineer-bot",
+      "name": "Grok / engineer-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/engineer-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/engineer-bot",
+        "packageName": "dsh-plugin-grok-engineer-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/engineer-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-engineering-lead",
+      "name": "Grok / engineering-lead",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/engineering-lead）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/engineering-lead",
+        "packageName": "dsh-plugin-grok-engineering-lead"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/engineering-lead",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-event-producer",
+      "name": "Grok / event-producer",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/event-producer）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/event-producer",
+        "packageName": "dsh-plugin-grok-event-producer"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/event-producer",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-event-request-desk",
+      "name": "Grok / event-request-desk",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/event-request-desk）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/event-request-desk",
+        "packageName": "dsh-plugin-grok-event-request-desk"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/event-request-desk",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-figma-bro",
+      "name": "Grok / figma-bro",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/figma-bro）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/figma-bro",
+        "packageName": "dsh-plugin-grok-figma-bro"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/figma-bro",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-flora",
+      "name": "Grok / flora",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/flora）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/flora",
+        "packageName": "dsh-plugin-grok-flora"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/flora",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-follow-through-agent",
+      "name": "Grok / follow-through-agent",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/follow-through-agent）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/follow-through-agent",
+        "packageName": "dsh-plugin-grok-follow-through-agent"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/follow-through-agent",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-frank",
+      "name": "Grok / frank",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/frank）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/frank",
+        "packageName": "dsh-plugin-grok-frank"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/frank",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-fuse",
+      "name": "Grok / fuse",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/fuse）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/fuse",
+        "packageName": "dsh-plugin-grok-fuse"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/fuse",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-haggle-bot",
+      "name": "Grok / haggle-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/haggle-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/haggle-bot",
+        "packageName": "dsh-plugin-grok-haggle-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/haggle-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-hiring-activity-monitor",
+      "name": "Grok / hiring-activity-monitor",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/hiring-activity-monitor）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/hiring-activity-monitor",
+        "packageName": "dsh-plugin-grok-hiring-activity-monitor"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/hiring-activity-monitor",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-home-robots",
+      "name": "Grok / home-robots",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/home-robots）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/home-robots",
+        "packageName": "dsh-plugin-grok-home-robots"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/home-robots",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-human-copywriter",
+      "name": "Grok / human-copywriter",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/human-copywriter）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/human-copywriter",
+        "packageName": "dsh-plugin-grok-human-copywriter"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/human-copywriter",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-image-gen-bot",
+      "name": "Grok / image-gen-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/image-gen-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/image-gen-bot",
+        "packageName": "dsh-plugin-grok-image-gen-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/image-gen-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-imogen",
+      "name": "Grok / imogen",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/imogen）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/imogen",
+        "packageName": "dsh-plugin-grok-imogen"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/imogen",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-import-bot",
+      "name": "Grok / import-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/import-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/import-bot",
+        "packageName": "dsh-plugin-grok-import-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/import-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-last30days",
+      "name": "Grok / last30days",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/last30days）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/last30days",
+        "packageName": "dsh-plugin-grok-last30days"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/last30days",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-leadsworth",
+      "name": "Grok / leadsworth",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/leadsworth）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/leadsworth",
+        "packageName": "dsh-plugin-grok-leadsworth"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/leadsworth",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-love",
+      "name": "Grok / love",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/love）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/love",
+        "packageName": "dsh-plugin-grok-love"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/love",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-luma-pages",
+      "name": "Grok / luma-pages",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/luma-pages）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/luma-pages",
+        "packageName": "dsh-plugin-grok-luma-pages"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/luma-pages",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-market-researcher",
+      "name": "Grok / market-researcher",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/market-researcher）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/market-researcher",
+        "packageName": "dsh-plugin-grok-market-researcher"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/market-researcher",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-marketing-analyst",
+      "name": "Grok / marketing-analyst",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/marketing-analyst）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/marketing-analyst",
+        "packageName": "dsh-plugin-grok-marketing-analyst"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/marketing-analyst",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-marketing-project-manager",
+      "name": "Grok / marketing-project-manager",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/marketing-project-manager）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/marketing-project-manager",
+        "packageName": "dsh-plugin-grok-marketing-project-manager"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/marketing-project-manager",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-mr-toms",
+      "name": "Grok / mr-toms",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/mr-toms）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/mr-toms",
+        "packageName": "dsh-plugin-grok-mr-toms"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/mr-toms",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-nightly-audit-engineer",
+      "name": "Grok / nightly-audit-engineer",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/nightly-audit-engineer）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/nightly-audit-engineer",
+        "packageName": "dsh-plugin-grok-nightly-audit-engineer"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/nightly-audit-engineer",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-nyc-parent",
+      "name": "Grok / nyc-parent",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/nyc-parent）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/nyc-parent",
+        "packageName": "dsh-plugin-grok-nyc-parent"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/nyc-parent",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-office-ops-desk",
+      "name": "Grok / office-ops-desk",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/office-ops-desk）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/office-ops-desk",
+        "packageName": "dsh-plugin-grok-office-ops-desk"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/office-ops-desk",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-overheard",
+      "name": "Grok / overheard",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/overheard）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/overheard",
+        "packageName": "dsh-plugin-grok-overheard"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/overheard",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-performance-marketer",
+      "name": "Grok / performance-marketer",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/performance-marketer）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/performance-marketer",
+        "packageName": "dsh-plugin-grok-performance-marketer"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/performance-marketer",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-pfp-bot",
+      "name": "Grok / pfp-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/pfp-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/pfp-bot",
+        "packageName": "dsh-plugin-grok-pfp-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/pfp-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-pg",
+      "name": "Grok / pg",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/pg）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/pg",
+        "packageName": "dsh-plugin-grok-pg"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/pg",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-pipeline-health-and-forecast",
+      "name": "Grok / pipeline-health-and-forecast",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/pipeline-health-and-forecast）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/pipeline-health-and-forecast",
+        "packageName": "dsh-plugin-grok-pipeline-health-and-forecast"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/pipeline-health-and-forecast",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-pitch-deck-coach",
+      "name": "Grok / pitch-deck-coach",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/pitch-deck-coach）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/pitch-deck-coach",
+        "packageName": "dsh-plugin-grok-pitch-deck-coach"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/pitch-deck-coach",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-pm-bot",
+      "name": "Grok / pm-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/pm-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/pm-bot",
+        "packageName": "dsh-plugin-grok-pm-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/pm-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-product-idea-stress-test",
+      "name": "Grok / product-idea-stress-test",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/product-idea-stress-test）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/product-idea-stress-test",
+        "packageName": "dsh-plugin-grok-product-idea-stress-test"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/product-idea-stress-test",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-product-marketer",
+      "name": "Grok / product-marketer",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/product-marketer）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/product-marketer",
+        "packageName": "dsh-plugin-grok-product-marketer"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/product-marketer",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-projects-manager",
+      "name": "Grok / projects-manager",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/projects-manager）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/projects-manager",
+        "packageName": "dsh-plugin-grok-projects-manager"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/projects-manager",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-prospector",
+      "name": "Grok / prospector",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/prospector）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/prospector",
+        "packageName": "dsh-plugin-grok-prospector"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/prospector",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-proto-bot",
+      "name": "Grok / proto-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/proto-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/proto-bot",
+        "packageName": "dsh-plugin-grok-proto-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/proto-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-qa-bot",
+      "name": "Grok / qa-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/qa-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/qa-bot",
+        "packageName": "dsh-plugin-grok-qa-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/qa-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-researchy",
+      "name": "Grok / researchy",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/researchy）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/researchy",
+        "packageName": "dsh-plugin-grok-researchy"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/researchy",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-sable-game-art",
+      "name": "Grok / sable-game-art",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/sable-game-art）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/sable-game-art",
+        "packageName": "dsh-plugin-grok-sable-game-art"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/sable-game-art",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-sales-call-coach",
+      "name": "Grok / sales-call-coach",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/sales-call-coach）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/sales-call-coach",
+        "packageName": "dsh-plugin-grok-sales-call-coach"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/sales-call-coach",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-seed-a91e4c",
+      "name": "Grok / seed-a91e4c",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/seed-a91e4c）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/seed-a91e4c",
+        "packageName": "dsh-plugin-grok-seed-a91e4c"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/seed-a91e4c",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-sell-bot",
+      "name": "Grok / sell-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/sell-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/sell-bot",
+        "packageName": "dsh-plugin-grok-sell-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/sell-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-seo-aeo-desk",
+      "name": "Grok / seo-aeo-desk",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/seo-aeo-desk）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/seo-aeo-desk",
+        "packageName": "dsh-plugin-grok-seo-aeo-desk"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/seo-aeo-desk",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-sequencer",
+      "name": "Grok / sequencer",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/sequencer）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/sequencer",
+        "packageName": "dsh-plugin-grok-sequencer"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/sequencer",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-sherlock",
+      "name": "Grok / sherlock",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/sherlock）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/sherlock",
+        "packageName": "dsh-plugin-grok-sherlock"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/sherlock",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-signal-prospector",
+      "name": "Grok / signal-prospector",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/signal-prospector）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/signal-prospector",
+        "packageName": "dsh-plugin-grok-signal-prospector"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/signal-prospector",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-site-audit",
+      "name": "Grok / site-audit",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/site-audit）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/site-audit",
+        "packageName": "dsh-plugin-grok-site-audit"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/site-audit",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-skippy",
+      "name": "Grok / skippy",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/skippy）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/skippy",
+        "packageName": "dsh-plugin-grok-skippy"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/skippy",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-stalk-bot",
+      "name": "Grok / stalk-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/stalk-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/stalk-bot",
+        "packageName": "dsh-plugin-grok-stalk-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/stalk-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-startup-qa-bot",
+      "name": "Grok / startup-qa-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/startup-qa-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/startup-qa-bot",
+        "packageName": "dsh-plugin-grok-startup-qa-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/startup-qa-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-tally",
+      "name": "Grok / tally",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/tally）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/tally",
+        "packageName": "dsh-plugin-grok-tally"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/tally",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-tech-demos",
+      "name": "Grok / tech-demos",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/tech-demos）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/tech-demos",
+        "packageName": "dsh-plugin-grok-tech-demos"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/tech-demos",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-the-morning-newspaper",
+      "name": "Grok / the-morning-newspaper",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/the-morning-newspaper）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/the-morning-newspaper",
+        "packageName": "dsh-plugin-grok-the-morning-newspaper"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/the-morning-newspaper",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-tinkabot",
+      "name": "Grok / tinkabot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/tinkabot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/tinkabot",
+        "packageName": "dsh-plugin-grok-tinkabot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/tinkabot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-tradbot-2",
+      "name": "Grok / tradbot-2",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/tradbot-2）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/tradbot-2",
+        "packageName": "dsh-plugin-grok-tradbot-2"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/tradbot-2",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-video-editor",
+      "name": "Grok / video-editor",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/video-editor）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/video-editor",
+        "packageName": "dsh-plugin-grok-video-editor"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/video-editor",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-warm-intro-finder",
+      "name": "Grok / warm-intro-finder",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/warm-intro-finder）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/warm-intro-finder",
+        "packageName": "dsh-plugin-grok-warm-intro-finder"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/warm-intro-finder",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-webby",
+      "name": "Grok / webby",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/webby）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/webby",
+        "packageName": "dsh-plugin-grok-webby"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/webby",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-website-ops",
+      "name": "Grok / website-ops",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/website-ops）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/website-ops",
+        "packageName": "dsh-plugin-grok-website-ops"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/website-ops",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-writing-bot",
+      "name": "Grok / writing-bot",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/writing-bot）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/writing-bot",
+        "packageName": "dsh-plugin-grok-writing-bot"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/writing-bot",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-wtd",
+      "name": "Grok / wtd",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/wtd）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/wtd",
+        "packageName": "dsh-plugin-grok-wtd"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/wtd",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    },
+    {
+      "id": "dsh:grok-x-brief",
+      "name": "Grok / x-brief",
+      "description": "Grok Bot 的 DSH 预设插件包（bots/x-brief）。安装后在 DSH 会话预设中选择；不等同于创建 DS Bot 团队成员。原作者与许可见各包 README。",
+      "category": "other",
+      "kind": "dsh",
+      "execution": "trusted-worker",
+      "capabilities": [
+        "entry",
+        "process",
+        "worker"
+      ],
+      "tags": [
+        "grok-bot",
+        "agent-preset"
+      ],
+      "install": {
+        "spec": "git+https://github.com/brokep/grok-bots-for-deepseek-harness.git#ea8e4549b3232ca027428080961ff14957d7cd16&path:/bots/x-brief",
+        "packageName": "dsh-plugin-grok-x-brief"
+      },
+      "homepage": "https://github.com/brokep/grok-bots-for-deepseek-harness/tree/ea8e4549b3232ca027428080961ff14957d7cd16/bots/x-brief",
+      "repository": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+    }
+  ]
+}
